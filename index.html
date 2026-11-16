@@ -358,6 +358,22 @@
       display: block;
     }
 
+    .project-thumb--virama {
+      background: #080808;
+    }
+
+    .project-thumb--virama img {
+      position: absolute;
+      top: 0;
+      width: 30%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .project-thumb--virama img:nth-child(1) { left: 2%; }
+    .project-thumb--virama img:nth-child(2) { left: 35%; }
+    .project-thumb--virama img:nth-child(3) { left: 68%; }
+
     .project-body {
       padding: 1rem;
     }
@@ -645,9 +661,23 @@
     <section id="projects">
       <div class="container">
         <h1 class="section-title">Projects</h1>
-        <p class="section-sub">Selected work across AI, product growth, and market intelligence.</p>
+        <p class="section-sub">Selected work across AI, product growth, Android, and market intelligence.</p>
 
         <div class="projects-grid">
+          <!-- Virama: personal Android launcher -->
+          <a class="project" href="https://github.com/Nikkjoshi/virama-android-launcher" target="_blank" rel="noopener noreferrer">
+            <div class="project-thumb project-thumb--virama">
+              <img src="https://raw.githubusercontent.com/Nikkjoshi/virama-android-launcher/main/docs/screenshots/home.jpeg" alt="Virama home screen" loading="lazy" />
+              <img src="https://raw.githubusercontent.com/Nikkjoshi/virama-android-launcher/main/docs/screenshots/all-apps.jpeg" alt="Virama all apps screen" loading="lazy" />
+              <img src="https://raw.githubusercontent.com/Nikkjoshi/virama-android-launcher/main/docs/screenshots/settings.jpeg" alt="Virama appearance settings" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <h3>Virama: Minimal Android Launcher</h3>
+              <p>Built a text-first Android launcher with searchable apps, customizable favorites, and appearance settings. Source code and APK are available on GitHub.</p>
+              <div class="tags">Android • Kotlin • Jetpack Compose • UX • Reverse Engineering</div>
+            </div>
+          </a>
+
           <!-- Project 1: link | image | title (<= 5 words) | about (~20 words) | skills (max 5) -->
           <a class="project" href="https://www.notion.so/nikhileshjoshi/Scaling-TradeLab-A-Virtual-Brokerage-Platform-23807323fe21800bb36ad51623814710?source=copy_link" target="_blank" rel="noopener noreferrer">
             <div class="project-thumb">
